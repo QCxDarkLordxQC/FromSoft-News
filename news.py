@@ -207,7 +207,7 @@ def run(mode):
     cfg=json.loads((ROOT/'config.json').read_text(encoding='utf-8')); state=load_state()
     if mode == 'test':
         for topic in cfg['topics']:
-            send(webhook_url(topic['webhook_secret']),{'content':f'✅ Global News AI : test de connexion réussi pour {topic["name"]}. Ceci est un test, pas une actualité.'})
+            send(webhook_url(topic['webhook_secret']),{'content':f'✅ FromSoft News : test de connexion réussi pour {topic["name"]}. Ceci est un test, pas une actualité.'})
         return
     key=os.environ.get('GEMINI_API_KEY','').strip()
     if not key: raise ValueError('Secret GEMINI_API_KEY absent')
