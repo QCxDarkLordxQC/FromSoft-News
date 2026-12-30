@@ -6,18 +6,30 @@
   "history_days": 14,
   "topics": [
     {
-      "name": "FromSoftware",
+      "name": "FromSoftware et Hidetaka Miyazaki",
       "webhook_secret": "DISCORD_WEBHOOK_URL",
-      "gdelt_query": "(\"FromSoftware\" \"Hidetaka Miyazaki\")",
-      "google_query": "(FromSoftware OR \"Hidetaka Miyazaki\")",
+      "gdelt_query": "(\"FromSoftware\" OR \"From Software\" OR \"Hidetaka Miyazaki\" OR \"Miyazaki Hidetaka\")",
+      "google_query": "(\"FromSoftware\" OR \"From Software\" OR \"Hidetaka Miyazaki\" OR \"Miyazaki Hidetaka\")",
       "editions": {
-        "US:en": "", "GB:en": "", "CA:fr": "", "FR:fr": "",
-        "JP:ja": "(フロムソフトウェア OR FromSoftware)",
-        "KR:ko": "(프롬소프트웨어 OR FromSoftware)",
+        "US:en": "",
+        "GB:en": "",
+        "CA:fr": "",
+        "FR:fr": "",
+        "JP:ja": "(フロム・ソフトウェア OR フロムソフトウェア OR 宮崎英高 OR FromSoftware)",
+        "KR:ko": "(프롬소프트웨어 OR 미야자키 히데타카 OR FromSoftware)",
         "TW:zh-Hant": "(FromSoftware OR 宮崎英高)",
         "HK:zh-Hant": "(FromSoftware OR 宮崎英高)",
-        "DE:de": "", "ES:es": "", "MX:es": "", "IT:it": "", "BR:pt-419": "",
-        "PL:pl": "", "TR:tr": "", "IN:en": "", "AU:en": "", "NL:nl": ""
+        "DE:de": "",
+        "ES:es": "",
+        "MX:es": "",
+        "IT:it": "",
+        "BR:pt-419": "",
+        "PL:pl": "",
+        "TR:tr": "",
+        "IN:en": "",
+        "AU:en": "",
+        "NL:nl": ""
+},
       },
       "rss_feeds": []
     }
