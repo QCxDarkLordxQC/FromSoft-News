@@ -1,6 +1,6 @@
 {
   "model": "gemini-3.5-flash-lite",
-  "hours_back": 48,
+  "hours_back": 192,
   "max_candidates": 35,
   "max_posts_per_run": 5,
   "history_days": 14,
@@ -8,14 +8,14 @@
     {
       "name": "FromSoftware",
       "webhook_secret": "DISCORD_WEBHOOK_URL",
-      "gdelt_query": "(\"FromSoftware\" OR \"From Software\" OR \"The Duskbloods\" OR \"Elden Ring\" OR \"Hidetaka Miyazaki\")",
-      "google_query": "(FromSoftware OR \"From Software\" OR \"The Duskbloods\" OR \"Elden Ring\")",
+      "gdelt_query": "(\"FromSoftware\" \"Hidetaka Miyazaki\")",
+      "google_query": "(FromSoftware OR \"Hidetaka Miyazaki\")",
       "editions": {
         "US:en": "", "GB:en": "", "CA:fr": "", "FR:fr": "",
-        "JP:ja": "(フロム・ソフトウェア OR フロムソフトウェア OR エルデンリング OR FromSoftware OR \"The Duskbloods\")",
-        "KR:ko": "(프롬소프트웨어 OR 엘든 링 OR FromSoftware)",
-        "TW:zh-Hant": "(FromSoftware OR 艾爾登法環 OR 宮崎英高)",
-        "HK:zh-Hant": "(FromSoftware OR 艾爾登法環 OR 宮崎英高)",
+        "JP:ja": "(フロムソフトウェア OR FromSoftware)",
+        "KR:ko": "(프롬소프트웨어 OR FromSoftware)",
+        "TW:zh-Hant": "(FromSoftware OR 宮崎英高)",
+        "HK:zh-Hant": "(FromSoftware OR 宮崎英高)",
         "DE:de": "", "ES:es": "", "MX:es": "", "IT:it": "", "BR:pt-419": "",
         "PL:pl": "", "TR:tr": "", "IN:en": "", "AU:en": "", "NL:nl": ""
       },
