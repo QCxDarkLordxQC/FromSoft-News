@@ -2,7 +2,7 @@
   "model": "gemini-3.5-flash-lite",
   "hours_back": 192,
   "max_candidates": 35,
-  "max_posts_per_run": 5,
+  "max_posts_per_run": 10,
   "history_days": 14,
   "topics": [
     {
